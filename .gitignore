@@ -4,5 +4,5 @@ __pycache__/
 .venv/
 .env
 aws/
-aws/
 awscliv2.zip
+.sf/
