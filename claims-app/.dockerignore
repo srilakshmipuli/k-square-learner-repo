@@ -1,0 +1,15 @@
+# Never bake these into the image
+.git
+.gitignore
+tests/
+k8s/
+README.md
+requirements-dev.txt
+Dockerfile
+.dockerignore
+
+# Local junk
+__pycache__/
+*.pyc
+.env
+.venv/
